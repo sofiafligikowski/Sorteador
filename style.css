@@ -1,0 +1,52 @@
+*{
+    background: #FFC2E9;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Redaction 35", serif;
+}
+
+.dado{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+img{
+    width: 500px;
+}
+
+h1{
+    margin-bottom: 20px;
+    font-size: 80px;
+}
+
+h2{
+    font-size: 40px;
+}
+
+input{
+    padding: 12px 20px;
+    margin-top: 10px;
+    border: solid;
+    text-align: center;
+    color: #ffffff;
+    cursor: pointer;
+
+}
+
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+button{
+    font-size: 60px;
+    margin-top: 20px;
+    border: solid;
+    background: #CFFAD2;
+    color: #ffffff;
+    cursor: pointer;
+}
